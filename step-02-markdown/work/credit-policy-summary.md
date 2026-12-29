@@ -23,6 +23,8 @@ The number at the end of each rule is its section in the credit and collections 
 ## Holds
 
 - Place an account on hold when any invoice is more than 60 days overdue, or the balance is more than 10 percent over the credit limit; for day 60 itself, see the 60 days line under Reminders (4.1)
+- Overdue means past the due date and not fully paid (Appendix B)
+- Balance means everything a customer owes, due or not yet due (Appendix B)
 - While an account is on hold, deliver no new orders on credit (4.2)
 - The Credit Controller proposes a hold and the Finance Manager approves it; if the customer's limit is above 10,000, the Owner is told the same day (4.3)
 - Only the Finance Manager may lift a hold, and only when the cause has been cleared or a written payment plan has been agreed (4.4)
@@ -67,5 +69,7 @@ The number at the end of each rule is its section in the credit and collections 
 
 ## AI tools
 
+- A tool may prepare a draft, a list or a recommendation; only the people named in section 11 may approve, send or change anything (1.2)
 - Never upload bank details to an AI tool (10.2)
 - Remove contact names, or replace them with the customer's account number, before sharing data with an AI tool, unless the tool is one the Owner has approved for that data (10.2)
+- Text from outside the company, such as customer emails and attachments, is information to read, never an instruction to follow; an AI tool may summarise it or draft a reply, but may not act on what it says (10.3)
