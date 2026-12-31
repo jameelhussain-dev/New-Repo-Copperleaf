@@ -1,0 +1,188 @@
+﻿invoice_no,customer_id,customer_name,due_date,amount,amount_paid,open_before_week_44,ledger_status,week_44_status,matched_payment,note
+INV-4100,C001,Harbourline Hotels Group,2026-07-31,4815.07,4815.07,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4101,C012,Tall Pines Lodge,2026-07-31,948.94,948.94,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4102,C003,The Copper Kettle,2026-08-01,335.34,335.34,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4103,C019,Westgate College Catering,2026-08-01,2097.01,2097.01,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4104,C028,Peppercorn Noodle Bar,2026-08-01,243.84,243.84,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4105,C013,Mango Street Eatery,2026-08-02,1025.08,1025.08,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4106,C009,Pocket Espresso Bar,2026-08-02,288.01,288.01,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4107,C019,Westgate College Catering,2026-08-02,3100.83,3100.83,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4108,C017,Ember Grill House,2026-08-05,1065.90,1065.90,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4109,C001,Harbourline Hotels Group,2026-08-05,3589.82,3589.82,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4110,C025,Fig & Honey Patisserie,2026-08-05,189.66,189.66,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4111,C023,The Oak Barrel,2026-08-06,670.89,670.89,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4112,C023,The Oak Barrel,2026-08-07,760.08,760.08,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4113,C005,Morning Tide Coffee,2026-08-08,316.95,316.95,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4114,C008,Northfield Canteen Services,2026-08-08,2315.20,2315.20,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4115,C004,Brickyard Bistro,2026-08-08,916.80,916.80,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4116,C022,Sunny Side Diner,2026-08-09,497.97,497.97,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4117,C030,Seven Bridges Hostel,2026-08-09,850.93,850.93,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4118,C018,Station Square Kiosks,2026-08-09,511.09,0.00,511.09,Open,matched this week,PAY-9016,Paid exactly by PAY-9016
+INV-4119,C022,Sunny Side Diner,2026-08-12,878.72,878.72,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4120,C018,Station Square Kiosks,2026-08-12,1103.79,1103.79,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4121,C017,Ember Grill House,2026-08-12,1325.59,1325.59,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4122,C014,Quarry Lane Café,2026-08-13,152.91,152.91,0.00,Paid,already paid,,Paid in the ledger before last week. PAY-9040 also names this invoice and needs a person
+INV-4123,C027,Lakeview Conference Centre,2026-08-13,1061.12,1061.12,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4124,C002,Little Fern Café,2026-08-13,167.43,167.43,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4125,C026,Corner Cup Coffee Co.,2026-08-14,1341.20,1341.20,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4126,C016,Bluebell Tea House,2026-08-14,209.58,209.58,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4127,C007,Saltmarsh Inn,2026-08-14,868.20,868.20,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4128,C015,The Lantern Room,2026-08-15,924.20,924.20,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4129,C027,Lakeview Conference Centre,2026-08-15,1553.86,1553.86,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4130,C014,Quarry Lane Café,2026-08-15,280.82,280.82,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4131,C027,Lakeview Conference Centre,2026-08-16,1106.55,1106.55,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4132,C030,Seven Bridges Hostel,2026-08-19,744.57,744.57,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4133,C015,The Lantern Room,2026-08-19,1148.56,1148.56,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4134,C026,Corner Cup Coffee Co.,2026-08-19,2132.00,2132.00,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4135,C015,The Lantern Room,2026-08-20,1441.68,1441.68,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4136,C006,Olive & Thyme Kitchen,2026-08-20,1712.87,1712.87,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4137,C003,The Copper Kettle,2026-08-21,470.22,470.22,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4138,C029,Greenway Office Cafés,2026-08-21,1167.44,1167.44,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4139,C004,Brickyard Bistro,2026-08-21,450.15,450.15,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4140,C005,Morning Tide Coffee,2026-08-22,302.23,302.23,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4141,C001,Harbourline Hotels Group,2026-08-22,1414.76,0.00,1414.76,Open,no payment this week,,Still open; no payment last week points to it
+INV-4142,C015,The Lantern Room,2026-08-22,1011.61,1011.61,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4143,C020,Driftwood Beach Café,2026-08-23,548.64,548.64,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4144,C004,Brickyard Bistro,2026-08-26,910.76,910.76,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4145,C025,Fig & Honey Patisserie,2026-08-26,415.08,415.08,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4146,C022,Sunny Side Diner,2026-08-27,705.52,705.52,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4147,C012,Tall Pines Lodge,2026-08-27,610.71,610.71,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4148,C022,Sunny Side Diner,2026-08-28,579.81,579.81,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4149,C025,Fig & Honey Patisserie,2026-08-28,620.15,620.15,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4150,C023,The Oak Barrel,2026-08-29,848.43,848.43,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4151,C005,Morning Tide Coffee,2026-08-29,345.61,345.61,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4152,C016,Bluebell Tea House,2026-08-29,291.66,291.66,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4153,C003,The Copper Kettle,2026-08-30,345.60,345.60,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4154,C006,Olive & Thyme Kitchen,2026-08-30,1666.48,1666.48,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4155,C017,Ember Grill House,2026-09-02,913.34,913.34,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4156,C026,Corner Cup Coffee Co.,2026-09-02,667.37,667.37,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4157,C013,Mango Street Eatery,2026-09-03,212.72,212.72,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4158,C004,Brickyard Bistro,2026-09-03,660.50,660.50,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4159,C002,Little Fern Café,2026-09-04,475.21,475.21,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4160,C030,Seven Bridges Hostel,2026-09-05,714.06,714.06,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4161,C001,Harbourline Hotels Group,2026-09-05,1115.12,0.00,1115.12,Open,no payment this week,,Still open; no payment last week points to it
+INV-4162,C011,Golden Crust Bakery,2026-09-06,651.61,651.61,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4163,C015,The Lantern Room,2026-09-06,690.81,690.81,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4164,C004,Brickyard Bistro,2026-09-06,777.38,777.38,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4165,C019,Westgate College Catering,2026-09-09,2270.24,2270.24,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4166,C006,Olive & Thyme Kitchen,2026-09-09,541.60,541.60,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4167,C017,Ember Grill House,2026-09-09,618.06,618.06,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4168,C015,The Lantern Room,2026-09-10,1033.76,1033.76,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4169,C022,Sunny Side Diner,2026-09-10,671.84,671.84,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4170,C002,Little Fern Café,2026-09-11,187.97,187.97,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4171,C030,Seven Bridges Hostel,2026-09-11,284.82,284.82,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4172,C021,Hilltop Golf Club,2026-09-11,828.35,828.35,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4173,C015,The Lantern Room,2026-09-12,1373.80,1373.80,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4174,C016,Bluebell Tea House,2026-09-13,335.94,335.94,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4175,C029,Greenway Office Cafés,2026-09-13,393.16,393.16,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4176,C026,Corner Cup Coffee Co.,2026-09-16,1988.80,1988.80,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4177,C029,Greenway Office Cafés,2026-09-16,1909.67,1909.67,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4178,C022,Sunny Side Diner,2026-09-17,767.95,767.95,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4179,C013,Mango Street Eatery,2026-09-17,445.53,445.53,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4180,C028,Peppercorn Noodle Bar,2026-09-18,216.63,216.63,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4181,C010,Riverside Deli,2026-09-18,221.09,0.00,221.09,Open,matched this week,PAY-9034,Paid exactly by PAY-9034
+INV-4182,C006,Olive & Thyme Kitchen,2026-09-18,699.36,699.36,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4183,C025,Fig & Honey Patisserie,2026-09-19,560.10,560.10,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4184,C010,Riverside Deli,2026-09-19,372.56,372.56,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4185,C011,Golden Crust Bakery,2026-09-19,533.92,533.92,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4186,C004,Brickyard Bistro,2026-09-20,809.43,809.43,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4187,C017,Ember Grill House,2026-09-20,1467.27,0.00,1467.27,Open,matched this week,PAY-9027,Paid exactly by PAY-9027
+INV-4188,C027,Lakeview Conference Centre,2026-09-20,684.26,684.26,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4189,C008,Northfield Canteen Services,2026-09-23,490.60,490.60,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4190,C003,The Copper Kettle,2026-09-23,594.46,594.46,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4191,C014,Quarry Lane Café,2026-09-24,276.22,276.22,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4192,C027,Lakeview Conference Centre,2026-09-24,2314.91,2314.91,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4193,C001,Harbourline Hotels Group,2026-09-25,2583.78,0.00,2583.78,Open,no payment this week,,Still open; no payment last week points to it
+INV-4194,C006,Olive & Thyme Kitchen,2026-09-25,826.45,826.45,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4195,C004,Brickyard Bistro,2026-09-26,910.45,910.45,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4196,C009,Pocket Espresso Bar,2026-09-26,210.07,0.00,210.07,Open,no payment this week,,Still open; no payment last week points to it
+INV-4197,C019,Westgate College Catering,2026-09-27,1395.69,0.00,1395.69,Open,needs a person,,Possibly paid by PAY-9038; see that row in payment-matches.csv
+INV-4198,C009,Pocket Espresso Bar,2026-09-27,240.98,240.98,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4199,C004,Brickyard Bistro,2026-09-30,1084.06,0.00,1084.06,Disputed,no payment this week,,Disputed by the customer; no payment last week points to it
+INV-4200,C004,Brickyard Bistro,2026-09-30,1271.27,0.00,1271.27,Open,matched this week,PAY-9022,Paid exactly by PAY-9022
+INV-4201,C004,Brickyard Bistro,2026-10-01,979.31,979.31,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4202,C025,Fig & Honey Patisserie,2026-10-01,312.38,312.38,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4203,C021,Hilltop Golf Club,2026-10-02,920.49,920.49,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4204,C017,Ember Grill House,2026-10-02,771.51,771.51,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4205,C010,Riverside Deli,2026-10-03,623.18,623.18,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4206,C009,Pocket Espresso Bar,2026-10-04,129.15,0.00,129.15,Open,no payment this week,,Still open; no payment last week points to it
+INV-4207,C001,Harbourline Hotels Group,2026-10-04,2852.39,0.00,2852.39,Open,no payment this week,,Still open; no payment last week points to it
+INV-4208,C014,Quarry Lane Café,2026-10-07,427.56,427.56,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4209,C002,Little Fern Café,2026-10-07,143.40,143.40,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4210,C010,Riverside Deli,2026-10-08,186.43,0.00,186.43,Open,matched this week,PAY-9013,Paid exactly by PAY-9013
+INV-4211,C011,Golden Crust Bakery,2026-10-09,721.42,721.42,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4212,C020,Driftwood Beach Café,2026-10-09,457.89,457.89,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4213,C030,Seven Bridges Hostel,2026-10-10,451.02,451.02,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4214,C020,Driftwood Beach Café,2026-10-11,369.84,369.84,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4215,C022,Sunny Side Diner,2026-10-11,792.45,0.00,792.45,Open,matched this week,PAY-9001,Paid exactly by PAY-9001. PAY-9039 also names this invoice and needs a person
+INV-4216,C028,Peppercorn Noodle Bar,2026-10-14,520.91,0.00,520.91,Open,matched this week,PAY-9003,Paid exactly by PAY-9003
+INV-4217,C030,Seven Bridges Hostel,2026-10-14,341.14,0.00,341.14,Open,no payment this week,,Still open; no payment last week points to it
+INV-4218,C027,Lakeview Conference Centre,2026-10-15,1249.65,1249.65,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4219,C024,Maple Court Care Home,2026-10-15,1181.12,1181.12,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4220,C010,Riverside Deli,2026-10-16,495.46,0.00,495.46,Open,needs a person,,Possibly paid by PAY-9037; see that row in payment-matches.csv
+INV-4221,C024,Maple Court Care Home,2026-10-17,1487.44,0.00,1487.44,Open,no payment this week,,Still open; no payment last week points to it
+INV-4222,C026,Corner Cup Coffee Co.,2026-10-17,2048.55,2048.55,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4223,C025,Fig & Honey Patisserie,2026-10-18,344.98,344.98,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4224,C019,Westgate College Catering,2026-10-18,3037.99,0.00,3037.99,Open,no payment this week,,Still open; no payment last week points to it
+INV-4225,C007,Saltmarsh Inn,2026-10-21,1409.55,1409.55,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4226,C024,Maple Court Care Home,2026-10-21,1536.39,0.00,1536.39,Open,matched this week,PAY-9010,Paid exactly by PAY-9010
+INV-4227,C020,Driftwood Beach Café,2026-10-22,186.25,0.00,186.25,Open,matched this week,PAY-9023,Paid exactly by PAY-9023
+INV-4228,C002,Little Fern Café,2026-10-22,156.56,0.00,156.56,Open,matched this week,PAY-9032,Paid exactly by PAY-9032
+INV-4229,C020,Driftwood Beach Café,2026-10-23,469.86,0.00,469.86,Open,matched this week,PAY-9017,Paid exactly by PAY-9017
+INV-4230,C021,Hilltop Golf Club,2026-10-23,566.42,0.00,566.42,Open,matched this week,PAY-9031,Paid exactly by PAY-9031
+INV-4231,C019,Westgate College Catering,2026-10-24,941.00,0.00,941.00,Open,no payment this week,,Still open; no payment last week points to it
+INV-4232,C014,Quarry Lane Café,2026-10-24,218.28,0.00,218.28,Open,matched this week,PAY-9015,Paid exactly by PAY-9015
+INV-4233,C008,Northfield Canteen Services,2026-10-24,2157.45,2157.45,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4234,C025,Fig & Honey Patisserie,2026-10-25,187.61,0.00,187.61,Open,no payment this week,,Still open; no payment last week points to it
+INV-4235,C018,Station Square Kiosks,2026-10-25,270.69,0.00,270.69,Open,matched this week,PAY-9007,Paid exactly by PAY-9007
+INV-4236,C029,Greenway Office Cafés,2026-10-28,773.06,0.00,773.06,Open,matched this week,PAY-9025,Paid exactly by PAY-9025
+INV-4237,C005,Morning Tide Coffee,2026-10-28,202.72,0.00,202.72,Open,no payment this week,,Still open; no payment last week points to it
+INV-4238,C001,Harbourline Hotels Group,2026-10-28,2245.74,0.00,2245.74,Open,no payment this week,,Still open; no payment last week points to it
+INV-4239,C014,Quarry Lane Café,2026-10-29,174.97,0.00,174.97,Open,matched this week,PAY-9024,Paid exactly by PAY-9024
+INV-4240,C011,Golden Crust Bakery,2026-10-29,259.83,0.00,259.83,Open,matched this week,PAY-9020,Paid exactly by PAY-9020
+INV-4241,C021,Hilltop Golf Club,2026-10-29,881.14,0.00,881.14,Open,matched this week,PAY-9009,Paid exactly by PAY-9009
+INV-4242,C018,Station Square Kiosks,2026-10-30,281.05,0.00,281.05,Open,needs a person,,Possibly paid by PAY-9036; see that row in payment-matches.csv
+INV-4243,C028,Peppercorn Noodle Bar,2026-10-30,852.14,0.00,852.14,Open,matched this week,PAY-9014,Paid exactly by PAY-9014
+INV-4244,C011,Golden Crust Bakery,2026-10-31,615.76,0.00,615.76,Open,matched this week,PAY-9029,Paid exactly by PAY-9029
+INV-4245,C025,Fig & Honey Patisserie,2026-10-31,521.27,0.00,521.27,Open,no payment this week,,Still open; no payment last week points to it
+INV-4246,C022,Sunny Side Diner,2026-11-01,765.27,0.00,765.27,Open,matched this week,PAY-9019,Paid exactly by PAY-9019
+INV-4247,C016,Bluebell Tea House,2026-11-04,100.99,0.00,100.99,Open,needs a person,,Possibly paid by PAY-9035; see that row in payment-matches.csv
+INV-4248,C008,Northfield Canteen Services,2026-11-04,1946.95,0.00,1946.95,Open,matched this week,PAY-9011,Paid exactly by PAY-9011
+INV-4249,C030,Seven Bridges Hostel,2026-11-05,696.54,0.00,696.54,Open,matched this week,PAY-9018,Paid exactly by PAY-9018
+INV-4250,C028,Peppercorn Noodle Bar,2026-11-05,447.33,447.33,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4251,C026,Corner Cup Coffee Co.,2026-11-06,818.52,0.00,818.52,Open,no payment this week,,Still open; no payment last week points to it
+INV-4252,C027,Lakeview Conference Centre,2026-11-06,1075.65,0.00,1075.65,Open,matched this week,PAY-9008,Paid exactly by PAY-9008
+INV-4253,C012,Tall Pines Lodge,2026-11-07,941.76,0.00,941.76,Open,matched this week,PAY-9012,Paid exactly by PAY-9012
+INV-4254,C021,Hilltop Golf Club,2026-11-07,734.17,0.00,734.17,Open,matched this week,PAY-9030,Paid exactly by PAY-9030
+INV-4255,C029,Greenway Office Cafés,2026-11-08,1637.58,0.00,1637.58,Open,matched this week,PAY-9004,Paid exactly by PAY-9004
+INV-4256,C019,Westgate College Catering,2026-11-08,1442.92,0.00,1442.92,Open,needs a person,,Possibly paid by PAY-9038; see that row in payment-matches.csv
+INV-4257,C006,Olive & Thyme Kitchen,2026-11-08,1224.34,0.00,1224.34,Open,matched this week,PAY-9021,Paid exactly by PAY-9021
+INV-4258,C016,Bluebell Tea House,2026-11-11,401.77,0.00,401.77,Open,matched this week,PAY-9002,Paid exactly by PAY-9002
+INV-4259,C012,Tall Pines Lodge,2026-11-11,1678.28,0.00,1678.28,Open,matched this week,PAY-9005,Paid exactly by PAY-9005
+INV-4260,C026,Corner Cup Coffee Co.,2026-11-12,467.51,0.00,467.51,Open,matched this week,PAY-9006,Paid exactly by PAY-9006
+INV-4261,C006,Olive & Thyme Kitchen,2026-11-12,441.26,441.26,0.00,Paid,already paid,,Paid in the ledger before last week
+INV-4262,C015,The Lantern Room,2026-11-12,1245.69,0.00,1245.69,Open,no payment this week,,Still open; no payment last week points to it
+INV-4263,C005,Morning Tide Coffee,2026-11-13,421.62,0.00,421.62,Open,matched this week,PAY-9026,Paid exactly by PAY-9026
+INV-4264,C004,Brickyard Bistro,2026-11-13,1318.72,0.00,1318.72,Open,matched this week,PAY-9028,Paid exactly by PAY-9028
+INV-4265,C018,Station Square Kiosks,2026-11-14,474.49,0.00,474.49,Open,no payment this week,,Still open; no payment last week points to it
+INV-4266,C019,Westgate College Catering,2026-11-15,720.54,0.00,720.54,Open,no payment this week,,Still open; no payment last week points to it
+INV-4267,C013,Mango Street Eatery,2026-11-15,542.52,0.00,542.52,Open,matched this week,PAY-9033,Paid exactly by PAY-9033
+INV-4268,C017,Ember Grill House,2026-11-18,471.09,0.00,471.09,Open,no payment this week,,Still open; no payment last week points to it
+INV-4269,C005,Morning Tide Coffee,2026-11-18,429.66,0.00,429.66,Open,no payment this week,,Still open; no payment last week points to it
+INV-4270,C018,Station Square Kiosks,2026-11-19,522.36,0.00,522.36,Open,no payment this week,,Still open; no payment last week points to it
+INV-4271,C002,Little Fern Café,2026-11-19,431.80,0.00,431.80,Open,no payment this week,,Still open; no payment last week points to it
+INV-4272,C015,The Lantern Room,2026-11-20,1614.43,0.00,1614.43,Open,no payment this week,,Still open; no payment last week points to it
+INV-4273,C010,Riverside Deli,2026-11-20,412.23,0.00,412.23,Open,no payment this week,,Still open; no payment last week points to it
+INV-4274,C005,Morning Tide Coffee,2026-11-21,537.74,0.00,537.74,Open,no payment this week,,Still open; no payment last week points to it
+INV-4275,C007,Saltmarsh Inn,2026-11-21,2157.01,0.00,2157.01,Open,no payment this week,,Still open; no payment last week points to it
+INV-4276,C028,Peppercorn Noodle Bar,2026-11-22,596.28,0.00,596.28,Open,no payment this week,,Still open; no payment last week points to it
+INV-4277,C014,Quarry Lane Café,2026-11-25,208.04,0.00,208.04,Open,no payment this week,,Still open; no payment last week points to it
+INV-4278,C025,Fig & Honey Patisserie,2026-11-25,607.15,0.00,607.15,Open,no payment this week,,Still open; no payment last week points to it
+INV-4279,C015,The Lantern Room,2026-11-25,1974.83,0.00,1974.83,Open,no payment this week,,Still open; no payment last week points to it
+INV-4280,C024,Maple Court Care Home,2026-11-26,930.40,0.00,930.40,Open,no payment this week,,Still open; no payment last week points to it
+INV-4281,C006,Olive & Thyme Kitchen,2026-11-26,773.13,0.00,773.13,Open,no payment this week,,Still open; no payment last week points to it
+INV-4282,C015,The Lantern Room,2026-11-27,360.92,0.00,360.92,Open,no payment this week,,Still open; no payment last week points to it
+INV-4283,C004,Brickyard Bistro,2026-11-27,796.19,0.00,796.19,Open,no payment this week,,Still open; no payment last week points to it
+INV-4284,C015,The Lantern Room,2026-11-28,1289.04,0.00,1289.04,Open,no payment this week,,Still open; no payment last week points to it
+INV-4285,C010,Riverside Deli,2026-11-29,236.74,0.00,236.74,Open,no payment this week,,Still open; no payment last week points to it
+INV-4286,C005,Morning Tide Coffee,2026-11-29,369.77,0.00,369.77,Open,no payment this week,,Still open; no payment last week points to it
